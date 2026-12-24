@@ -9,4 +9,5 @@ import org.springframework.context.annotation.*;
 public class BeanConfiguration {
     @Bean public EvaluateLeadUseCase evaluateLeadUseCase(LeadRepositoryPort r) { return new LeadEvaluationService(r); }
     @Bean public SaasPlatformUseCase saasPlatformUseCase(SaasRepositoryPort r) { return new SaasPlatformService(r); }
+    @Bean public ChatMemoryUseCase chatMemoryUseCase(ChatMemoryRepositoryPort r) { return new ChatMemoryService(r); }
 }
